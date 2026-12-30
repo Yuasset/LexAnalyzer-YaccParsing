@@ -1,4 +1,4 @@
-/*Author: YuşaÇağatay Günaydın, Student_Number:s211210086, Course:Derleyici Tasarımı*/
+/*Author: YuşaÇağatay Günaydın, Course:Derleyici Tasarımı*/
 %{
   #include <stdio.h> /*Kütüphane*/
   #include <stdlib.h> /*Kütüphane*/

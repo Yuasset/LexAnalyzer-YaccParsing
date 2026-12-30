@@ -442,7 +442,7 @@ int yy_flex_debug = 0;
 #define YY_RESTORE_YY_MORE_OFFSET
 char *yytext;
 #line 1 "lex.l"
-/*Author: YuşaÇağatay Günaydın, Student_Number:s211210086, Course:Derleyici Tasarımı*/
+/*Author: YuşaÇağatay Günaydın, Course:Derleyici Tasarımı*/
 #line 3 "lex.l"
   #include <stdio.h> /*Kütüphane*/
   #include <stdlib.h> /*Kütüphane*/

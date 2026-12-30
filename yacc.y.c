@@ -1310,7 +1310,7 @@ yyreturnlab:
 
 int main(void)
 {
-  printf ("Öğrenci: Yuşa Çağatay GÜNAYDIN, No: s211210086 \n\n");
+  printf ("Öğrenci: Yuşa Çağatay GÜNAYDIN \n\n");
   printf ("Lex ve Yacc Analiz Motoruna Hoşgeldiniz \n");
   printf ("işlemler: Çıkartma, Toplama, Çarpma ve Bölme \n");
   printf ("İşlem önceliği dikkate alınır. Örnek: (2+2)*2 = 8 \n\n");

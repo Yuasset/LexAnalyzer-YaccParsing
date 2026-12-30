@@ -1,4 +1,4 @@
-/*Author: YuşaÇağatay Günaydın, Student_Number:s211210086, Course:Derleyici Tasarımı*/
+/*Author: YuşaÇağatay Günaydın, Course:Derleyici Tasarımı*/
 %{
   #include <stdio.h> /*Kütüphane*/
   #include <stdlib.h> /*Kütüphane*/
@@ -29,7 +29,7 @@ expression: '(' expression ')' { $$ = $2; }; /*Birden fazla ifadeler için*/
 
 int main(void)
 {
-  printf ("Öğrenci: Yuşa Çağatay GÜNAYDIN, No: s211210086 \n\n");
+  printf ("Öğrenci: Yuşa Çağatay GÜNAYDIN \n\n");
   printf ("Lex ve Yacc Analiz Motoruna Hoşgeldiniz \n");
   printf ("işlemler: Çıkartma, Toplama, Çarpma ve Bölme \n");
   printf ("İşlem önceliği dikkate alınır. Örnek: (2+2)*2 = 8 \n\n");
